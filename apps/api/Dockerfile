@@ -13,7 +13,7 @@ RUN pnpm build
 
 # Build stage
 # Multi-arch index digest; needs periodic refresh
-FROM mcr.microsoft.com/dotnet/sdk:10.0.402-noble@sha256:0d99ebf1ccad15037b5c98c9fe8979d6b8dbac23812feae2277a0b277b5c5ffa AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405-noble@sha256:aff8e56307cc2389d1b07d60a2d9512402361d445be6e24630e1edf89ae50bcd AS build
 WORKDIR /src
 
 # Copy global.json, Directory.*.props, .editorconfig, slnx, and project lock files
